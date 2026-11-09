@@ -30,10 +30,3 @@ Es una aplicación estática de un solo archivo (`index.html`). Los nodos Agroli
 ## Asistente con Gemini (opcional)
 
 En Asistente IA, Opciones del modelo, se puede pegar una clave de la API de Gemini y activar la casilla. La clave queda solo en la memoria del navegador. Sin clave se usa un motor local de reglas.
-
-## Despliegue en Vercel
-
-1. Subir esta carpeta a un repositorio de GitHub.
-2. En Vercel, elegir «Add New Project» e importar el repositorio.
-3. Dejar Framework Preset en «Other» y no definir comando de build ni carpeta de salida.
-4. Pulsar «Deploy».
